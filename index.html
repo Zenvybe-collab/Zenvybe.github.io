@@ -17,7 +17,7 @@
           <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#pasos">pasos</a>
+                <a class="nav-link active" aria-current="page" href="#inicio" onclick="goToSlide(0)">inicio</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="https://www.youtube.com/watch?v=216l1NSPUTY">Referencia</a>
@@ -27,21 +27,21 @@
         </div>
       </nav>
    <section class="hero d-flex align-items-center text-center text-white">
-        <div class="container">
-           <div class="hero-box mx-auto p-5 rounded">
-                <h1 class="display-4 fw-bold">Bienvenido a la Máquina Retro</h1>
-             <p class="lead">Tu destino para juegos clásicos y nostalgia.</p>
-            </div>
+        <div class="Slide active">
+            <section id="inicio" class="hero d-flex align-items-center text-center text-white">
+                <div class="hero-box mx-auto p-5 rounded">
+                    <h1 class="display-4 fw-bold">Bienvenido a la Máquina Retro</h1>
+                    <p class="lead">Tu destino para juegos clásicos y nostalgia.</p>
+                </div>
             <button class="btn btn-primary btn-lg" onclick="nextSlide()">Comenzar</button>
         </div>
     </section>
     <title>máquina retro</title>
 </head>
 <body>
-    <div class="Slide active">
+    <div class="Slide">
         <main class="container py-5">
-            <section id="pasos" class="mb-5">
-                <h2 class="mb-5">Pasos para crear tu Máquina Retro</h2>
+             <h2 class="mb-5">Pasos para crear tu Máquina Retro</h2>
                     <h3 class="mb-5">Paso 1</h3>
                     <p class="mb-5">Reúne tus materiales: Necesitarás una Raspberry Pi, una tarjeta microSD, un controlador USB, una pantalla y una fuente de alimentación.</p>
         </main>

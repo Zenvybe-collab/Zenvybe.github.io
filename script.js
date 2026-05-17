@@ -1,11 +1,32 @@
-let current = 0;
 const slides = document.querySelectorAll(".Slide");
-function nextSlide () {
-  slides[current].classList.remove("active");
-  current++; 
-  if (current >= slides.length) {
-    current = slides.length - 1;
-  }
-  slides[current].classList.add("active");
-  if (current === slides.length - 1) 
+
+let currentSlide = 0;
+
+function showSlide(index){
+
+    slides.forEach(slide => {
+        slide.classList.remove("active");
+    });
+
+    slides[index].classList.add("active");
+}
+
+function nextSlide(){
+
+    currentSlide++;
+
+    if(currentSlide >= slides.length){
+        currentSlide = 0;
+    }
+
+    showSlide(currentSlide);
+}
+
+showSlide(currentSlide);
+
+function goToSlide(index){
+
+    currentSlide = index;
+
+    showSlide(currentSlide);
 }
